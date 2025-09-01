@@ -1,0 +1,6 @@
+@TestCookie_HostAddress = http://localhost:5062
+
+GET {{TestCookie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
