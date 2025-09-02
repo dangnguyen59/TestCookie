@@ -1,0 +1,29 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.cache
+*.log
+
+# VS Code / Rider / IDE
+.vscode/
+.idea/
+
+# Configuration
+appsettings.Development.json
+appsettings.Local.json
+.env
+
+# Publish output
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.staticwebassets.endpoints.json
+
+# Others
+TestCookie_1.0.zip
