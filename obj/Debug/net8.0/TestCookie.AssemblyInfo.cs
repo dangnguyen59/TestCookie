@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestCookie")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58894829f1dbf4a51f94b1fe9796120d536ff4b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestCookie")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestCookie")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
